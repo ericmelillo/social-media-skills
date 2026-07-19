@@ -71,6 +71,7 @@ See each skill's `SKILL.md` for trigger phrases, inputs, and dependencies.
 | [gemini-carousel](skills/gemini-carousel/) | Slide-by-slide carousel generator with an approval gate. |
 | [quote-post](skills/quote-post/) | Claude writes the quote, Gemini recreates the image with the quote baked in. |
 | [analytics-dashboard](skills/analytics-dashboard/) | LinkedIn Analytics export to interactive React dashboard plus 5 data-backed recommendations. |
+| [x-source-packet](skills/x-source-packet/) | Collect current X evidence through Xquik, pasted links, or CSV exports before drafting content. |
 <!-- SKILLS:END -->
 
 ## Installation
@@ -162,6 +163,9 @@ Once installed, ask Claude to help with content tasks and it will pick the right
 ### Analytics
 - `analytics-dashboard` — LinkedIn export to dashboard + 5 recommendations
 
+### Research
+- `x-source-packet` - current X evidence through Xquik, pasted links, or CSV exports
+
 ## Prerequisites
 
 A few skills need external services. Set these environment variables before use:
@@ -170,6 +174,7 @@ A few skills need external services. Set these environment variables before use:
 |---|---|
 | `APIFY_API_TOKEN` | post-scorer, reels-scripting |
 | `GOOGLE_AI_API_KEY` | reels-scripting (Gemini 2.5 Flash video analysis) |
+| `XQUIK_API_KEY` | x-source-packet (optional X search, trends, and post lookup) |
 
 Set them with:
 

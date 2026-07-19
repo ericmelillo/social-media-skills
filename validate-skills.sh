@@ -92,7 +92,7 @@ for skill_dir in "$SKILLS_DIR"/*/; do
   if [[ $desc_len -eq 0 ]]; then
     err "description field missing or empty"
   elif [[ $desc_len -gt 1024 ]]; then
-    warn "description is $desc_len chars, consider trimming under 1024"
+    err "description exceeds 1024 characters ($desc_len)"
   else
     ok "description present ($desc_len chars)"
   fi
